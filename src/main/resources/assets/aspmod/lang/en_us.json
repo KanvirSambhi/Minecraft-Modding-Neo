@@ -1,0 +1,13 @@
+{
+  "itemGroup.aspmod": "Example Mod Tab",
+  "block.aspmod.example_block": "Example Block",
+  "item.aspmod.example_item": "Example Item",
+
+  "aspmod.configuration.title": "ASP Mod Configs",
+  "aspmod.configuration.section.aspmod.common.toml": "ASP Mod Configs",
+  "aspmod.configuration.section.aspmod.common.toml.title": "ASP Mod Configs",
+  "aspmod.configuration.items": "Item List",
+  "aspmod.configuration.logDirtBlock": "Log Dirt Block",
+  "aspmod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "aspmod.configuration.magicNumber": "Magic Number"
+}
